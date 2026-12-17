@@ -1,0 +1,17 @@
+easyblock = 'ModuleRC'
+
+name = 'Python'
+version = '3.14'
+local_tool = 'GCCcore'
+local_tool_version = '15.2.0'
+versionsuffix=f'-{local_tool}-{local_tool_version}'
+
+homepage = 'https://python.org/'
+description = """Python is a programming language that lets you work more quickly and integrate your systems
+ more effectively."""
+
+toolchain = SYSTEM
+
+dependencies = [('Python', '%(version)s.2', '', (local_tool, local_tool_version))]
+
+moduleclass = 'lang'
