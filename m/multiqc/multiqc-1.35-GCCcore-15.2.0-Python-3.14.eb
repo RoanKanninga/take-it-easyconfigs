@@ -2,7 +2,7 @@ easyblock = 'PythonPackage'
 
 name = 'multiqc'
 version = '1.35'
-pyver = '3.14.2'
+pyver = '3.14'
 versionsuffix = '-Python-%s' % (pyver)
 
 # solving santiy check:
@@ -20,7 +20,7 @@ toolchainopts = {'pic': True}
 
 # depend on numpy because of https://github.com/biocore/scikit-bio/issues/1734
 dependencies = [
-    ('Python', '3.14.2'),
+    ('Python', '3.14'),
 ]
 
 # make sure they do not involve pip or setuptools as those two should be
