@@ -2,8 +2,8 @@ easyblock = 'PythonPackage'
 
 name = 'multiqc'
 version = '1.35'
-pyver = '3.14'
-versionsuffix = '-Python-%s' % (pyver)
+local_pyver = '3.14'
+versionsuffix = '-Python-%s' % (local_pyver)
 
 options = {'modulename': False,}
 
