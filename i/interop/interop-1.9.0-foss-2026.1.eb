@@ -1,0 +1,22 @@
+easyblock = 'Tarball'
+
+name = 'interop'
+version = '1.9.0'
+
+homepage = 'https://github.com/Illumina/interop'
+description = """The Illumina InterOp libraries are a set of common routines used for
+ reading InterOp metric files produced by Illumina sequencers"""
+
+toolchain = {'name': 'foss', 'version': '2026.1'}
+
+sources = ['InterOp-%(version)s-Linux-GNU.tar.gz']
+source_urls = ['https://github.com/Illumina/%(name)s/releases/download/v%(version)s/']
+checksums = ['7c79a62b735070a7a8405f5db21b77492f121e7846b257ff0ebb590fa23d90d4']
+
+
+sanity_check_paths = {
+    'files': ['bin/aggregate', 'bin/dumpbin', 'bin/dumptext', 'bin/summary'],
+    'dirs': ['bin/', 'include', 'lib64', 'share'],
+}
+
+moduleclass = 'bio'
